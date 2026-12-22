@@ -1,13 +1,12 @@
 {
-  "version_name": "1.4",
-  "version_code": 5,
-  "latest_version_name": "1.4",
-  "latest_version_code": 5,
-  "download_url": "https://github.com/tpctsu/mobile_eye_releases/releases/download/v1.4/mobile-eye-v1.4.apk",
-  "apk_url": "https://github.com/tpctsu/mobile_eye_releases/releases/download/v1.4/mobile-eye-v1.4.apk",
+  "version_name": "1.5",
+  "version_code": 6,
+  "latest_version_name": "1.5",
+  "latest_version_code": 6,
+  "download_url": "https://github.com/tpctsu/mobile_eye_releases/releases/download/v1.5/mobile-eye-v1.5.apk",
+  "apk_url": "https://github.com/tpctsu/mobile_eye_releases/releases/download/v1.5/mobile-eye-v1.5.apk",
   "fallback_url": "https://github.com/tpctsu/mobile_eye_releases/releases/latest/download/mobile-eye.apk",
   "release_notes": [
-    "Moved the 3 Setup Checklist cards (Camera, Accessibility, Calibration) into Settings menu",
-    "Cleaner, minimal Home screen centered around the Start/Stop hero button"
+    "Live 1:1 cursor size preview inside the Cursor Size slider card in Settings"
   ]
 }
