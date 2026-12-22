@@ -1,15 +1,13 @@
 {
-  "version_name": "1.8",
-  "version_code": 9,
-  "latest_version_name": "1.8",
-  "latest_version_code": 9,
-  "download_url": "https://github.com/tpctsu/mobile_eye_releases/releases/download/v1.8/mobile-eye-v1.8.apk",
-  "apk_url": "https://github.com/tpctsu/mobile_eye_releases/releases/download/v1.8/mobile-eye-v1.8.apk",
+  "version_name": "1.9",
+  "version_code": 10,
+  "latest_version_name": "1.9",
+  "latest_version_code": 10,
+  "download_url": "https://github.com/tpctsu/mobile_eye_releases/releases/download/v1.9/mobile-eye-v1.9.apk",
+  "apk_url": "https://github.com/tpctsu/mobile_eye_releases/releases/download/v1.9/mobile-eye-v1.9.apk",
   "fallback_url": "https://github.com/tpctsu/mobile_eye_releases/releases/latest/download/mobile-eye.apk",
   "release_notes": [
-    "Fixed vertical gaze tracking (stable eye-corner midline instead of eyelids)",
-    "Live FaceID-style Head & Eyes Positioning Guide with radial heat map & lighting check (luma)",
-    "Added Reset defaults button in Tracking & Accuracy section",
-    "Added local CSV diagnostics logging & Auto Micro-Adjust toggles (100% offline)"
+    "Slower, steadier calibration (950ms settle, 22 samples per point) & safer inset corner grid",
+    "Live eye-gaze motion trail, transition guide line, and color-coded target sightline during calibration"
   ]
 }
