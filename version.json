@@ -1,12 +1,12 @@
 {
-  "version_name": "1.5",
-  "version_code": 6,
-  "latest_version_name": "1.5",
-  "latest_version_code": 6,
-  "download_url": "https://github.com/tpctsu/mobile_eye_releases/releases/download/v1.5/mobile-eye-v1.5.apk",
-  "apk_url": "https://github.com/tpctsu/mobile_eye_releases/releases/download/v1.5/mobile-eye-v1.5.apk",
+  "version_name": "1.6",
+  "version_code": 7,
+  "latest_version_name": "1.6",
+  "latest_version_code": 7,
+  "download_url": "https://github.com/tpctsu/mobile_eye_releases/releases/download/v1.6/mobile-eye-v1.6.apk",
+  "apk_url": "https://github.com/tpctsu/mobile_eye_releases/releases/download/v1.6/mobile-eye-v1.6.apk",
   "fallback_url": "https://github.com/tpctsu/mobile_eye_releases/releases/latest/download/mobile-eye.apk",
   "release_notes": [
-    "Live 1:1 cursor size preview inside the Cursor Size slider card in Settings"
+    "New custom fiery eye app icon (legacy + adaptive icons across all densities)"
   ]
 }
