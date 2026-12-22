@@ -1,14 +1,15 @@
 {
-  "version_name": "1.7",
-  "version_code": 8,
-  "latest_version_name": "1.7",
-  "latest_version_code": 8,
-  "download_url": "https://github.com/tpctsu/mobile_eye_releases/releases/download/v1.7/mobile-eye-v1.7.apk",
-  "apk_url": "https://github.com/tpctsu/mobile_eye_releases/releases/download/v1.7/mobile-eye-v1.7.apk",
+  "version_name": "1.8",
+  "version_code": 9,
+  "latest_version_name": "1.8",
+  "latest_version_code": 9,
+  "download_url": "https://github.com/tpctsu/mobile_eye_releases/releases/download/v1.8/mobile-eye-v1.8.apk",
+  "apk_url": "https://github.com/tpctsu/mobile_eye_releases/releases/download/v1.8/mobile-eye-v1.8.apk",
   "fallback_url": "https://github.com/tpctsu/mobile_eye_releases/releases/latest/download/mobile-eye.apk",
   "release_notes": [
-    "Minimal Home screen: removed OTA button, moved Settings to bottom-right gear icon only",
-    "Calibration instructions pop-up before starting (posture & camera angle)",
-    "Color-coded calibration quality score & accuracy percentage bar"
+    "Fixed vertical gaze tracking (stable eye-corner midline instead of eyelids)",
+    "Live FaceID-style Head & Eyes Positioning Guide with radial heat map & lighting check (luma)",
+    "Added Reset defaults button in Tracking & Accuracy section",
+    "Added local CSV diagnostics logging & Auto Micro-Adjust toggles (100% offline)"
   ]
 }
