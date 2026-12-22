@@ -1,12 +1,14 @@
 {
-  "version_name": "1.6",
-  "version_code": 7,
-  "latest_version_name": "1.6",
-  "latest_version_code": 7,
-  "download_url": "https://github.com/tpctsu/mobile_eye_releases/releases/download/v1.6/mobile-eye-v1.6.apk",
-  "apk_url": "https://github.com/tpctsu/mobile_eye_releases/releases/download/v1.6/mobile-eye-v1.6.apk",
+  "version_name": "1.7",
+  "version_code": 8,
+  "latest_version_name": "1.7",
+  "latest_version_code": 8,
+  "download_url": "https://github.com/tpctsu/mobile_eye_releases/releases/download/v1.7/mobile-eye-v1.7.apk",
+  "apk_url": "https://github.com/tpctsu/mobile_eye_releases/releases/download/v1.7/mobile-eye-v1.7.apk",
   "fallback_url": "https://github.com/tpctsu/mobile_eye_releases/releases/latest/download/mobile-eye.apk",
   "release_notes": [
-    "New custom fiery eye app icon (legacy + adaptive icons across all densities)"
+    "Minimal Home screen: removed OTA button, moved Settings to bottom-right gear icon only",
+    "Calibration instructions pop-up before starting (posture & camera angle)",
+    "Color-coded calibration quality score & accuracy percentage bar"
   ]
 }
